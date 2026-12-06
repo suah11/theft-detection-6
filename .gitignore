@@ -1,0 +1,15 @@
+models/
+*.onnx
+*.gguf
+results*/
+final_*/
+abl_*/
+yolo_*/
+f[0-9]_*/
+live_*.csv
+demo_*.mp4
+verdict_*.jpg
+cap_*.jpg
+story_*.jpg
+llama_server.log
+__pycache__/
